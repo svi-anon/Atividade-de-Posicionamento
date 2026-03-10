@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+
+body {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+
+.topo-fixo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    background-color: #1a1a1a;
+    border-bottom: 3px solid #bc0000;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+    z-index: 1000;
+}
+
+
+.menu-lateral {
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 200px;
+    height: calc(100vh - 60px);
+    background-color: #1a1a1a;
+    border-right: 2px solid #333;
+    padding: 20px;
+}
+
+
+.menu-lateral ul {
+    list-style: none;
+}
+
+
+.menu-lateral li {
+    padding: 15px 0;
+    border-bottom: 1px solid #333;
+    color: #888;
+    cursor: pointer;
+}
+
+
+.conteudo-principal {
+    margin-top: 60px;
+    margin-left: 200px;
+    padding: 40px;
+}
+
+
+.card-manga {
+    background-color: #1e1e1e;
+    border: 1px solid #444;
+    padding: 20px;
+    border-radius: 4px;
+}
+
+
+.card-manga h2 {
+    color: #bc0000;
+    margin-bottom: 20px;
+}
+
+
+.card-manga ul {
+    list-style-position: inside;
+    line-height: 2;
+}
+
+
+.status-leitura {
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px dashed #bc0000;
+    text-align: center;
+}
